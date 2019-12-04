@@ -1,6 +1,6 @@
 ## How to use FlagWaver
 
-In order to use FlagWaver, you must first supply an image file for your flag. There are two ways of doing this: **Web** and **File**. You can switch between these two modes by clicking the buttons under 'Upload image'.
+In order to use FlagWaver, you must first supply an image file for your flag. There are two ways of doing this: **Web** and **File**. You can switch between these two modes by clicking the buttons under **Upload image**.
 
 First is **Web** mode, which allows you to upload an image from the web by entering its URL. Note that some websites may not allow images to be directly loaded by other sites such as FlagWaver, so consider hosting your images on an image host such as PhotoBucket, Imgur or Flickr, etc.
 
