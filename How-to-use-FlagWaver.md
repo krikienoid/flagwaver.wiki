@@ -38,6 +38,7 @@ The **Reset camera** button will set the camera to its initial position.
 
 - **One-finger drag** - Rotate.
 - **Two-finger drag** - Pan.
+- **Pinch-to-zoom** - Zoom.
 
 #### Mouse
 
